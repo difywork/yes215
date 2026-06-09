@@ -1,0 +1,168 @@
+.wrapper {
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  position: relative;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.panel {
+  stroke: rgba(255, 255, 255, 0.72);
+  stroke-width: 1.2;
+  filter: url(#shadowSoft);
+}
+
+.backgroundGlow {
+  opacity: 0.95;
+}
+
+.ringTrack {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.62);
+  stroke-width: 48;
+  filter: url(#shadowSoft);
+}
+
+.ringGlass {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.42);
+  stroke-width: 36;
+}
+
+.ringSegmentA,
+.ringSegmentB,
+.ringSegmentC {
+  fill: none;
+  stroke-width: 24;
+  stroke-linecap: round;
+  filter: url(#glowRing);
+}
+
+.ringSegmentA { stroke: url(#ringSweepA); }
+.ringSegmentB { stroke: url(#ringSweepB); }
+.ringSegmentC { stroke: url(#ringSweepC); }
+
+.innerGuide {
+  fill: none;
+  stroke: rgba(103, 127, 188, 0.18);
+  stroke-width: 2;
+  stroke-dasharray: 4 14;
+}
+
+.centerDisc {
+  fill: url(#centerFill);
+  stroke: rgba(255, 255, 255, 0.9);
+  stroke-width: 10;
+  filter: url(#shadowSoft);
+}
+
+.centerRingOuter,
+.centerRingInner {
+  fill: none;
+  stroke: rgba(116, 140, 198, 0.22);
+}
+
+.centerRingOuter { stroke-width: 2.4; }
+.centerRingInner { stroke-width: 1.6; }
+
+.centerTitle {
+  font: 900 42px/1 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  fill: #0a1834;
+  letter-spacing: -0.035em;
+}
+
+.centerSubtitle {
+  font: 760 18px/1 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  fill: #687796;
+  letter-spacing: 0.18em;
+}
+
+.arrowLayer {
+  isolation: isolate;
+}
+
+.arrow {
+  fill: none;
+  stroke: #5f7098;
+  stroke-width: 2.45;
+  stroke-linecap: round;
+  marker-end: url(#arrowHead);
+  filter: url(#glowArrow);
+}
+
+.nodeRing {
+  fill: rgba(255, 255, 255, 0.82);
+  stroke: rgba(255, 255, 255, 0.92);
+  stroke-width: 4;
+  filter: url(#shadowNode);
+}
+
+.nodeBody {
+  stroke: rgba(255, 255, 255, 0.5);
+  stroke-width: 2;
+}
+
+.nodeShine {
+  fill: url(#nodeGloss);
+  opacity: 0.75;
+}
+
+.nodeLabel {
+  font: 830 28px/1 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  fill: #ffffff;
+  paint-order: stroke;
+  stroke: rgba(23, 37, 77, 0.16);
+  stroke-width: 1.4px;
+  letter-spacing: -0.02em;
+  dominant-baseline: middle;
+}
+
+.nodeIcon {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.92);
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.94;
+}
+
+.calloutLine {
+  fill: none;
+  stroke: rgba(154, 179, 233, 0.9);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 2 7;
+}
+
+.calloutDot {
+  fill: rgba(255, 255, 255, 0.98);
+  stroke: rgba(153, 172, 224, 0.82);
+  stroke-width: 1.5;
+}
+
+.calloutText {
+  font: 700 14px/1.08 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  fill: #415170;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 1100px) {
+  .wrapper { width: min(100%, 1000px); }
+  .centerTitle { font-size: 38px; }
+  .nodeLabel { font-size: 24px; }
+  .calloutText { font-size: 12px; }
+}
+
+@media (max-width: 860px) {
+  .wrapper { width: min(100%, 820px); }
+  .centerTitle { font-size: 34px; }
+  .centerSubtitle { font-size: 15px; }
+  .nodeLabel { font-size: 20px; }
+  .calloutText { font-size: 11px; }
+}
